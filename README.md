@@ -99,7 +99,7 @@ I enjoy taking ownership of complete systems, solving production problems, impro
 
 ### Full Stack Engineer — Codes TechVista
 
-**Aug 2024 – Present**
+**Aug 2024 – jul 2026**
 
 * Build and maintain end-to-end production applications across frontend, backend, databases, APIs, and deployment.
 * Develop applications using React, Next.js, Node.js, authentication, real-time features, and third-party integrations.
@@ -116,13 +116,6 @@ I enjoy taking ownership of complete systems, solving production problems, impro
 * Designed and integrated REST APIs, JWT authentication, service integrations, Firebase features, and real-time functionality.
 * Worked with Git/GitHub, API testing, debugging, code reviews, and iterative feature delivery.
 
-### Junior Backend Developer — Logicators
-
-**May 2021 – Jun 2022**
-
-* Supported backend development using Python and Node.js.
-* Worked on APIs, database operations, validation, debugging, and backend maintenance.
-* Integrated backend services with web applications and gained hands-on production development experience.
 
 ---
 
